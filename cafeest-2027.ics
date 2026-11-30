@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cafeest//NL
+BEGIN:VEVENT
+UID:cafeest-2027@cafeest.be
+DTSTAMP:20261016T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:Cafeest
+LOCATION:Park Viteux\, 9840 Nazareth-De Pinte
+DESCRIPTION:Gratis festival in Park Viteux. Live muziek\, dj-sets\, BBQ en De Pinte Got Talent. Meer info op cafeest.be
+END:VEVENT
+END:VCALENDAR
